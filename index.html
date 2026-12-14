@@ -372,15 +372,22 @@
       <h2 class="cta-title" style="margin-top:20px;">Hablemos de Design Systems y Productos Digitales.</h2>
       <p class="cta-sub">
         Disponible para roles de liderazgo en Design Systems, UI y
-        gobernanza de productos digitales.
+        gobernanza de productos digitales. Déjame tus datos y te responderé a la brevedad.
       </p>
-      <div class="cta-actions">
-        <a class="btn btn--primary" href="mailto:carlomurga@gmail.com">
-          carlomurga@gmail.com <span class="arrow">→</span>
-        </a>
-        <a class="btn btn--outline-light" href="#">Descargar CV</a>
-        <a class="btn btn--outline-light" href="#" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+      
+      <!-- Formulario de Contacto -->
+      <form action="https://formsubmit.co/carlomurga@gmail.com" method="POST" class="contact-form">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Tu nombre" required />
+          <input type="email" name="email" placeholder="Tu correo" required />
+        </div>
+        <textarea name="message" rows="3" placeholder="Tu mensaje..." required></textarea>
+        <div class="form-actions">
+          <button type="submit" class="btn btn--primary">Enviar mensaje <span class="arrow">→</span></button>
+          <a href="#" class="btn btn--outline-light" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </form>
+
     </div>
 
     <div class="footer-meta">

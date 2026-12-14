@@ -375,15 +375,18 @@
         gobernanza de productos digitales. Déjame tus datos y te responderé a la brevedad.
       </p>
       
-      <!-- Formulario de Contacto -->
-      <form action="https://formsubmit.co/carlomurga@gmail.com" method="POST" class="contact-form">
+      <!-- Formulario de Contacto con AJAX (Sin recarga) -->
+      <form id="contact-form" action="https://formsubmit.co/ajax/carlomurga@gmail.com" method="POST" class="contact-form">
+        <!-- Configuraciones ocultas de FormSubmit -->
+        <input type="hidden" name="_captcha" value="false" />
+        
         <div class="form-row">
           <input type="text" name="name" placeholder="Tu nombre" required />
           <input type="email" name="email" placeholder="Tu correo" required />
         </div>
         <textarea name="message" rows="3" placeholder="Tu mensaje..." required></textarea>
         <div class="form-actions">
-          <button type="submit" class="btn btn--primary">Enviar mensaje <span class="arrow">→</span></button>
+          <button type="submit" id="submit-btn" class="btn btn--primary">Enviar mensaje <span class="arrow">→</span></button>
           <a href="#" class="btn btn--outline-light" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </form>

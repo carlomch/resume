@@ -27,10 +27,10 @@
 
   if (form) {
     form.addEventListener('submit', function (e) {
-      e.preventDefault(); // Evita que la página se recargue
+      e.preventDefault();
 
       const originalText = submitBtn.innerHTML;
-      submitBtn.innerHTML = 'Enviando...'; // Cambia el texto del botón
+      submitBtn.innerHTML = 'Enviando...';
       submitBtn.disabled = true;
       submitBtn.style.opacity = '0.7';
 
@@ -45,12 +45,11 @@
       })
       .then(response => {
         if (response.ok) {
-          form.reset(); // Limpia los campos
+          form.reset();
           submitBtn.innerHTML = '¡Mensaje enviado! ✓';
-          submitBtn.style.backgroundColor = 'var(--accent-2)'; // Se pone verde/cian
+          submitBtn.style.backgroundColor = 'var(--accent-2)';
           submitBtn.style.opacity = '1';
           
-          // Vuelve a la normalidad después de 3 segundos
           setTimeout(() => {
             submitBtn.innerHTML = originalText;
             submitBtn.style.backgroundColor = '';
@@ -58,7 +57,7 @@
           }, 3000);
         } else {
           submitBtn.innerHTML = 'Error. Intenta de nuevo.';
-          submitBtn.style.backgroundColor = '#B91C1C'; // Rojo
+          submitBtn.style.backgroundColor = '#B91C1C';
           submitBtn.style.opacity = '1';
         }
       })

@@ -84,7 +84,7 @@
       company: 'UTP',
       period: '2021 — Actual',
       badgeClass: 'badge--gov',
-      title: 'Design System Institucional',
+      title: 'Design System UTP',
       subtitle: 'Estrategia, gobernanza y adopción multi-equipo',
       // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/utp.jpg'
       image: '',
@@ -109,7 +109,7 @@
       company: 'Intercorp · Indigital · Ágora',
       period: '2019 — 2021',
       badgeClass: 'badge--beta',
-      title: 'Creación de la app Ágora y nacimiento del Design System',
+      title: 'App Agora y Design System',
       subtitle: 'Co-creación 0→1 en células ágiles',
       // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/agora.jpg'
       image: '',
@@ -134,7 +134,7 @@
       company: 'Interbank · Tunki',
       period: '2018 — 2019',
       badgeClass: 'badge--stable',
-      title: 'App Billetera Digital Tunki',
+      title: 'Tunki App',
       subtitle: 'Experiencia UX/UI, iteración y consistencia',
       // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/tunki.jpg'
       image: '',
@@ -159,7 +159,7 @@
       company: 'Platanitos E-commerce',
       period: '2014 — 2018',
       badgeClass: 'badge--beta',
-      title: 'Autoservicio desde la app (omnicanal)',
+      title: 'Autoservicio Platanitos',
       subtitle: 'Experiencia de compra conectada y conversión',
       // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/platanitos.jpg'
       image: '',
@@ -289,7 +289,6 @@
     });
   });
 
-  // Cierre por botón, backdrop o "Volver"
   modal.addEventListener('click', function (e) {
     const closer = e.target.closest('[data-close-modal]');
     if (!closer) return;
@@ -297,7 +296,6 @@
     closeCase();
   });
 
-  // Cierre con Escape
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !modal.hidden) {
       closeCase();

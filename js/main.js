@@ -86,6 +86,8 @@
       badgeClass: 'badge--gov',
       title: 'Design System Institucional',
       subtitle: 'Estrategia, gobernanza y adopción multi-equipo',
+      // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/utp.jpg'
+      image: '',
       lead: 'Diseñé y lideré el sistema de diseño institucional de UTP como una capacidad transversal, no como una librería aislada: un marco de trabajo con reglas claras de contribución, mantenimiento y evolución que permite a múltiples equipos y productos construir con consistencia y velocidad.',
       reto: 'La institución operaba con múltiples equipos y productos digitales, cada uno resolviendo componentes, estilos y patrones de forma independiente, lo que generaba inconsistencias visuales, retrabajo y fricción entre diseño y desarrollo.',
       rol: 'Lideré la estrategia, creación y evolución del Design System; dirigí equipos multidisciplinarios de UI y desarrollo; definí el modelo de gobernanza y acompañé la adopción en toda la organización.',
@@ -109,6 +111,8 @@
       badgeClass: 'badge--beta',
       title: 'Creación de la app Ágora y nacimiento del Design System',
       subtitle: 'Co-creación 0→1 en células ágiles',
+      // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/agora.jpg'
+      image: '',
       lead: 'Participé en la definición y creación de la aplicación Ágora desde cero, trabajando en células ágiles con producto y desarrollo. A la par del producto, co-creé el Design System inicial para dar consistencia visual y operativa a los equipos.',
       reto: 'Construir una nueva experiencia digital en un entorno ágil, con múltiples células trabajando en paralelo y sin un lenguaje visual ni componentes compartidos.',
       rol: 'Lideré equipos de diseño en células ágiles, co-creé el Design System inicial y establecí las bases de estandarización visual y colaboración con desarrollo.',
@@ -132,6 +136,8 @@
       badgeClass: 'badge--stable',
       title: 'App Billetera Digital Tunki',
       subtitle: 'Experiencia UX/UI, iteración y consistencia',
+      // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/tunki.jpg'
+      image: '',
       lead: 'Trabajé la experiencia UX/UI de la billetera digital Tunki con un enfoque de mejora continua: insights, pruebas e iteración constante para elevar la claridad, consistencia y eficiencia de la interfaz.',
       reto: 'Mejorar la experiencia de una billetera digital en un contexto financiero, donde la claridad, confianza y consistencia de la interfaz impactan directamente en el uso del producto.',
       rol: 'Diseño UX/UI e iteración basada en insights y pruebas; estandarización de interfaz y lineamientos; impulso de herramientas colaborativas y componentes reutilizables.',
@@ -155,6 +161,8 @@
       badgeClass: 'badge--beta',
       title: 'Autoservicio desde la app (omnicanal)',
       subtitle: 'Experiencia de compra conectada y conversión',
+      // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/platanitos.jpg'
+      image: '',
       lead: 'Diseñé una experiencia de compra conectada entre el canal físico y el digital, incorporando funcionalidades de autoservicio desde la app para agilizar la experiencia en tienda y mantener coherencia en todo el recorrido.',
       reto: 'Unificar la experiencia de compra en un entorno omnicanal, reduciendo fricción en tienda y conectando el recorrido digital con el físico sin perder coherencia de marca.',
       rol: 'Diseño UX, web y mobile; interfaces front-end responsivas; funcionalidades de autoservicio en tienda desde la app; piezas gráficas para campañas.',
@@ -176,15 +184,43 @@
 
   let lastFocused = null;
 
+  function renderMedia(c) {
+    if (c.image) {
+      return `
+        <div class="case-detail-media">
+          <img src="${c.image}" alt="Imagen referencial de ${c.title}" loading="lazy" />
+        </div>
+      `;
+    }
+
+    return `
+      <div class="case-detail-media" aria-label="Espacio para imagen referencial del caso">
+        <div class="case-detail-media__placeholder">
+          <svg class="case-detail-media__icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+            <circle cx="8.5" cy="9.5" r="1.5"></circle>
+            <path d="M21 15l-5-5L5 20"></path>
+          </svg>
+          <span class="case-detail-media__badge">Imagen referencial</span>
+          <span class="case-detail-media__title">${c.company}</span>
+          <span class="case-detail-media__hint">Espacio listo para captura del proyecto</span>
+        </div>
+      </div>
+    `;
+  }
+
   function renderCase(c) {
     const list = (items) => items.map(item => `<li><span>${item}</span></li>`).join('');
     const tags = c.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
 
     return `
+      ${renderMedia(c)}
+
       <div class="case-detail-top">
         <span class="case-badge ${c.badgeClass}">${c.period}</span>
         <span class="case-detail-company">${c.company}</span>
       </div>
+
       <h3 class="case-detail-title" id="case-modal-title">${c.title}</h3>
       <p class="case-detail-subtitle">${c.subtitle}</p>
       <p class="case-detail-lead">${c.lead}</p>
@@ -211,10 +247,7 @@
       <div class="case-detail-tags">${tags}</div>
 
       <div class="case-detail-actions">
-        <a href="#contacto" class="btn btn--primary" data-close-modal>
-          Hablemos de un reto similar <span class="arrow">→</span>
-        </a>
-        <button type="button" class="btn btn--ghost" data-close-modal>Cerrar</button>
+        <button type="button" class="btn btn--primary" data-close-modal>Volver</button>
       </div>
     `;
   }
@@ -256,14 +289,11 @@
     });
   });
 
-  // Cierre por botón, backdrop o CTA interno
+  // Cierre por botón, backdrop o "Volver"
   modal.addEventListener('click', function (e) {
     const closer = e.target.closest('[data-close-modal]');
     if (!closer) return;
-
-    const isAnchor = closer.tagName === 'A' && closer.getAttribute('href') === '#contacto';
-    if (!isAnchor) e.preventDefault();
-
+    e.preventDefault();
     closeCase();
   });
 

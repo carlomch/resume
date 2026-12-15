@@ -10,7 +10,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
-<!-- Enlace al archivo CSS externo -->
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -25,6 +24,7 @@
 
     <nav class="nav" aria-label="Navegación principal">
       <a href="#sistema">Sistema</a>
+      <a href="#portafolio">Portafolio</a>
       <a href="#casos">Casos</a>
       <a href="#liderazgo">Liderazgo</a>
       <a href="#educacion">Formación</a>
@@ -49,8 +49,8 @@
           digitales consistentes, eficientes y escalables.
         </p>
         <div class="hero-actions">
-          <a href="#casos" class="btn btn--primary">
-            Ver casos <span class="arrow">→</span>
+          <a href="#portafolio" class="btn btn--primary">
+            Ver portafolio <span class="arrow">→</span>
           </a>
           <a href="cv-carlo-murga.pdf" download="cv-carlo-murga.pdf" class="btn btn--ghost">Descargar CV</a>
         </div>
@@ -79,7 +79,7 @@
     </div>
   </section>
 
-  <!-- ================= METRICS (AZUL OSCURO) ================= -->
+  <!-- ================= METRICS ================= -->
   <section class="metrics" aria-label="Indicadores de experiencia">
     <div class="container metrics-grid">
       <div class="metric reveal">
@@ -163,8 +163,125 @@
     </div>
   </section>
 
-  <!-- ================= CASES ================= -->
-  <section class="section section--surface" id="casos">
+  <!-- ================= PORTAFOLIO ================= -->
+  <section class="section section--surface" id="portafolio">
+    <div class="container">
+      <div class="cases-head">
+        <div class="reveal">
+          <span class="eyebrow">Portafolio de experiencia</span>
+          <h2 class="section-title">Design Systems y productos digitales en acción.</h2>
+          <p class="section-lead">
+            Cuatro iniciativas clave donde lideré estrategia, diseño de producto,
+            gobernanza y adopción de sistemas para escalar experiencias digitales.
+          </p>
+        </div>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- 01 UTP -->
+        <article class="portfolio-card reveal">
+          <div class="portfolio-top">
+            <span class="portfolio-num">01 / UTP</span>
+            <span class="case-badge badge--gov">2021 — Actual</span>
+          </div>
+          <h3 class="portfolio-title">Design System Institucional</h3>
+          <p class="portfolio-subtitle">Estrategia, gobernanza y adopción multi-equipo</p>
+          <p class="portfolio-desc">
+            Lideré la creación y evolución del Design System institucional para
+            asegurar escalabilidad y consistencia en todos los productos digitales.
+            Definí el modelo de gobernanza —contribución, mantenimiento y versionado—
+            y estandaricé componentes, flujos y patrones. Implementé librerías y
+            buenas prácticas en Figma para optimizar la colaboración entre diseño
+            y desarrollo, impulsando la adopción en múltiples equipos.
+          </p>
+          <div class="case-foot">
+            <span class="tag">gobernanza</span>
+            <span class="tag">design tokens</span>
+            <span class="tag">librerías Figma</span>
+            <span class="tag">UI + Dev</span>
+            <span class="tag">escalabilidad</span>
+          </div>
+        </article>
+
+        <!-- 02 ÁGORA -->
+        <article class="portfolio-card reveal">
+          <div class="portfolio-top">
+            <span class="portfolio-num">02 / ÁGORA</span>
+            <span class="case-badge badge--beta">2019 — 2021</span>
+          </div>
+          <h3 class="portfolio-title">Creación de la App y Nacimiento del Design System</h3>
+          <p class="portfolio-subtitle">Co-creación desde cero en células ágiles</p>
+          <p class="portfolio-desc">
+            Participé en la creación y definición de la aplicación Ágora, liderando
+            equipos de diseño en entornos ágiles para mejorar la experiencia del
+            producto y aumentar la adopción y recurrencia de usuarios. Co-creé y
+            estructuré el Design System inicial de Ágora, estableciendo las bases
+            de estandarización, consistencia visual y alineación entre producto
+            y desarrollo.
+          </p>
+          <div class="case-foot">
+            <span class="tag">product design</span>
+            <span class="tag">design system 0→1</span>
+            <span class="tag">agile</span>
+            <span class="tag">UX/UI</span>
+            <span class="tag">adopción</span>
+          </div>
+        </article>
+
+        <!-- 03 TUNKI -->
+        <article class="portfolio-card reveal">
+          <div class="portfolio-top">
+            <span class="portfolio-num">03 / TUNKI</span>
+            <span class="case-badge badge--stable">2018 — 2019</span>
+          </div>
+          <h3 class="portfolio-title">App Billetera Digital Tunki</h3>
+          <p class="portfolio-subtitle">Experiencia UX/UI, iteración y consistencia</p>
+          <p class="portfolio-desc">
+            Optimicé la experiencia de usuario de la billetera digital mediante
+            iteración continua basada en insights y pruebas con usuarios.
+            Estandaricé la interfaz con lineamientos claros que mejoraron la
+            consistencia y eficiencia del equipo, sentando las bases de
+            componentes reutilizables y fortaleciendo la alineación
+            diseño-desarrollo.
+          </p>
+          <div class="case-foot">
+            <span class="tag">fintech</span>
+            <span class="tag">UX research</span>
+            <span class="tag">UI systems</span>
+            <span class="tag">testing</span>
+            <span class="tag">componentes</span>
+          </div>
+        </article>
+
+        <!-- 04 PLATANITOS -->
+        <article class="portfolio-card reveal">
+          <div class="portfolio-top">
+            <span class="portfolio-num">04 / PLATANITOS</span>
+            <span class="case-badge badge--beta">2014 — 2018</span>
+          </div>
+          <h3 class="portfolio-title">Autoservicio desde la App (Omnicanal)</h3>
+          <p class="portfolio-subtitle">Experiencia de compra conectada y conversión</p>
+          <p class="portfolio-desc">
+            Optimicé la experiencia de compra en un entorno omnicanal incorporando
+            funcionalidades de autoservicio en tienda desde la aplicación móvil.
+            Diseñé interfaces front-end responsivas y piezas gráficas para campañas,
+            logrando mejorar la conversión y mantener coherencia en toda la
+            experiencia digital.
+          </p>
+          <div class="case-foot">
+            <span class="tag">e-commerce</span>
+            <span class="tag">omnicanal</span>
+            <span class="tag">mobile app</span>
+            <span class="tag">front-end</span>
+            <span class="tag">conversión</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CASES (Resumen) ================= -->
+  <section class="section" id="casos">
     <div class="container">
       <div class="cases-head">
         <div class="reveal">
@@ -240,7 +357,7 @@
     </div>
   </section>
 
-  <!-- ================= LEADERSHIP (AZUL OSCURO) ================= -->
+  <!-- ================= LEADERSHIP ================= -->
   <section class="section leadership" id="liderazgo">
     <div class="container leadership-grid">
       <div class="reveal">
@@ -364,7 +481,7 @@
 
 </main>
 
-<!-- ================= CTA / FOOTER (AZUL OSCURO) ================= -->
+<!-- ================= CTA / FOOTER ================= -->
 <footer class="cta" id="contacto">
   <div class="container">
     <div class="reveal">
@@ -375,7 +492,6 @@
         gobernanza de productos digitales. Déjame tus datos y te responderé a la brevedad.
       </p>
       
-      <!-- Formulario de Contacto con AJAX (Sin recarga) -->
       <form id="contact-form" action="https://formsubmit.co/ajax/carlomurga@gmail.com" method="POST" class="contact-form">
         <input type="hidden" name="_captcha" value="false" />
         
@@ -391,7 +507,6 @@
 
     </div>
 
-    <!-- Footer Meta con enlaces actualizados -->
     <div class="footer-meta">
       <span>© 2026 Carlo Antonio Murga Chavez</span>
       <div class="footer-links">
@@ -402,7 +517,6 @@
   </div>
 </footer>
 
-<!-- Enlace al archivo JS externo -->
 <script src="js/main.js" defer></script>
 
 </body>

@@ -737,6 +737,8 @@ ul { margin: 0; padding: 0; list-style: none; }
   line-height: 1.7;
   max-width: 76ch;
 }
+
+/* Bloques internos (El reto, Mi rol, Qué hice, Resultados) */
 .case-detail-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -747,16 +749,63 @@ ul { margin: 0; padding: 0; list-style: none; }
   background: var(--bg);
   border: 1px solid var(--line);
   border-radius: 16px;
-  padding: 28px;
+  padding: 26px 28px 28px;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.case-detail-block:hover {
+  border-color: #B9C7D9;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Encabezado vistoso de cada bloque */
+.case-detail-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed var(--line);
+}
+.case-detail-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(37, 99, 235, .18);
+  box-shadow: 0 1px 2px rgba(11,18,32,.04);
 }
 .case-detail-block h4 {
+  margin: 0;
   font-family: var(--font-mono);
-  font-size: 11.5px;
-  letter-spacing: .08em;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .09em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-bottom: 14px;
 }
+/* Variante teal para Resultados e impacto */
+.case-detail-block--resultados .case-detail-icon {
+  background: var(--accent-2-soft);
+  color: #0F766E;
+  border-color: rgba(20, 184, 166, .25);
+}
+.case-detail-block--resultados h4 {
+  color: #0F766E;
+}
+/* Variante suave para El reto */
+.case-detail-block--reto .case-detail-icon {
+  background: #FEF3C7;
+  color: #B45309;
+  border-color: rgba(180, 83, 9, .20);
+}
+.case-detail-block--reto h4 {
+  color: #B45309;
+}
+
 .case-detail-block p {
   font-size: 15.5px;
   color: var(--text-muted);

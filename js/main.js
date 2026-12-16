@@ -79,6 +79,13 @@
 
   if (!modal || !modalBody || !triggers.length) return;
 
+  const icons = {
+    reto: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>`,
+    rol: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.3 3.1-5.5 7-5.5s7 2.2 7 5.5"/></svg>`,
+    acciones: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h10"/></svg>`,
+    resultados: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 17l5-5 4 3 7-8"/><path d="M16 7h4v4"/></svg>`
+  };
+
   const caseStudies = {
     utp: {
       company: 'UTP',
@@ -209,6 +216,19 @@
     `;
   }
 
+  function renderBlock(title, type, contentHtml, icon) {
+    const modifier = type ? ` case-detail-block--${type}` : '';
+    return `
+      <div class="case-detail-block${modifier}">
+        <div class="case-detail-head">
+          <span class="case-detail-icon">${icon}</span>
+          <h4>${title}</h4>
+        </div>
+        ${contentHtml}
+      </div>
+    `;
+  }
+
   function renderCase(c) {
     const list = (items) => items.map(item => `<li><span>${item}</span></li>`).join('');
     const tags = c.tags.map(tag => `<span class="tag">${tag}</span>`).join('');
@@ -226,22 +246,10 @@
       <p class="case-detail-lead">${c.lead}</p>
 
       <div class="case-detail-grid">
-        <div class="case-detail-block">
-          <h4>El reto</h4>
-          <p>${c.reto}</p>
-        </div>
-        <div class="case-detail-block">
-          <h4>Mi rol</h4>
-          <p>${c.rol}</p>
-        </div>
-        <div class="case-detail-block">
-          <h4>Qué hice</h4>
-          <ul>${list(c.acciones)}</ul>
-        </div>
-        <div class="case-detail-block">
-          <h4>Resultados e impacto</h4>
-          <ul>${list(c.resultados)}</ul>
-        </div>
+        ${renderBlock('El reto', 'reto', `<p>${c.reto}</p>`, icons.reto)}
+        ${renderBlock('Mi rol', 'rol', `<p>${c.rol}</p>`, icons.rol)}
+        ${renderBlock('Qué hice', 'acciones', `<ul>${list(c.acciones)}</ul>`, icons.acciones)}
+        ${renderBlock('Resultados e impacto', 'resultados', `<ul>${list(c.resultados)}</ul>`, icons.resultados)}
       </div>
 
       <div class="case-detail-tags">${tags}</div>

@@ -95,14 +95,14 @@
       subtitle: 'Estrategia, gobernanza y adopción multi-equipo',
       // Para mostrar una imagen, coloca la ruta aquí. Ej: 'assets/casos/utp.jpg'
       image: '',
-      lead: 'Diseñé y lideré el sistema de diseño institucional de UTP como una capacidad transversal, no como una librería aislada: un marco de trabajo con reglas claras de contribución, mantenimiento y evolución que permite a múltiples equipos y productos construir con consistencia y velocidad.',
-      reto: 'La institución operaba con múltiples equipos y productos digitales, cada uno resolviendo componentes, estilos y patrones de forma independiente, lo que generaba inconsistencias visuales, retrabajo y fricción entre diseño y desarrollo.',
-      rol: 'Lideré la estrategia, creación y evolución del Design System; dirigí equipos multidisciplinarios de UI y desarrollo; definí el modelo de gobernanza y acompañé la adopción en toda la organización.',
+      lead: 'Diseño y lidero el sistema de diseño institucional de UTP como una capacidad transversal, no como una librería aislada: un marco de trabajo con reglas claras de contribución, mantenimiento y evolución que permite a múltiples equipos y productos construir con consistencia y velocidad.',
+      reto: 'La institución opera con múltiples equipos y productos digitales, cada uno resolviendo componentes, estilos y patrones de forma independiente, lo que genera inconsistencias visuales, retrabajo y fricción entre diseño y desarrollo.',
+      rol: 'Lidero la estrategia, creación y evolución del Design System; dirijo equipos multidisciplinarios de UI y desarrollo; defino el modelo de gobernanza y acompaño la adopción en toda la organización.',
       acciones: [
-        'Definí el modelo de gobernanza: contribución, revisión, mantenimiento y versionado.',
-        'Estandaricé componentes, flujos y patrones de interacción reutilizables.',
-        'Implementé librerías compartidas y buenas prácticas en Figma para diseño y desarrollo.',
-        'Impulsé la evangelización y documentación para la adopción en múltiples equipos y productos.'
+        'Defino el modelo de gobernanza: contribución, revisión, mantenimiento y versionado.',
+        'Estandarizo componentes, flujos y patrones de interacción reutilizables.',
+        'Implemento librerías compartidas y buenas prácticas en Figma para diseño y desarrollo.',
+        'Impulso la evangelización y documentación para la adopción en múltiples equipos y productos.'
       ],
       resultados: [
         'Adopción multi-equipo del Design System como fuente única de verdad.',

@@ -905,7 +905,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   color: var(--accent-2);
 }
 
-/* Acciones agrupadas (UTP) */
+/* Acciones agrupadas (compatibilidad) */
 .case-detail-groups {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -947,6 +947,80 @@ ul { margin: 0; padding: 0; list-style: none; }
   width: 18px; height: 18px;
   font-size: 10px;
   margin-top: 2px;
+}
+
+/* =========================================================
+   HIGHLIGHT DE IMPACTO (OmniPay Platanitos)
+   ========================================================= */
+.case-impact-highlight {
+  background: rgba(11, 18, 32, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+}
+.case-impact-kicker {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 18px;
+}
+.case-impact-comparison {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.case-impact-side {
+  flex: 1;
+  min-width: 0;
+}
+.case-impact-value {
+  font-size: clamp(30px, 3.8vw, 44px);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: #fff;
+}
+.case-impact-side--accent .case-impact-value {
+  color: var(--accent-2);
+}
+.case-impact-label {
+  margin-top: 8px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.4;
+}
+.case-impact-arrow {
+  font-size: 28px;
+  line-height: 1;
+  color: var(--accent-2);
+  font-weight: 700;
+  flex: none;
+}
+.case-impact-footer {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding-top: 18px;
+  flex-wrap: wrap;
+}
+.case-impact-delta {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--accent-2);
+  line-height: 1;
+}
+.case-impact-footer-label {
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
 }
 
 .case-detail-tags {
@@ -1300,4 +1374,11 @@ body.modal-open { overflow: hidden; }
   .footer-meta { flex-direction: column; }
   .form-actions { flex-direction: column; }
   .form-actions .btn { width: 100%; justify-content: center; }
+
+  /* Highlight OmniPay en móvil */
+  .case-impact-highlight { padding: 20px; }
+  .case-impact-comparison { gap: 14px; }
+  .case-impact-arrow { font-size: 22px; }
+  .case-impact-label { font-size: 13.5px; }
+  .case-impact-delta { font-size: 24px; }
 }
